@@ -1,0 +1,1 @@
+const{contextBridge,ipcRenderer}=require("electron");contextBridge.exposeInMainWorld("cognara",{health:()=>ipcRenderer.invoke("health"),chat:b=>ipcRenderer.invoke("chat",b)});
